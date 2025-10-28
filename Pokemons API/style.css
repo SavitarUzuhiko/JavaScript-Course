@@ -1,0 +1,51 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: system-ui, sans-serif;
+}
+span, a, label {
+    display: inline-block;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+.box {
+    padding: 50px;
+}
+.title {
+    color: green;
+}
+.form {
+    margin-bottom: 15px;
+}
+.label {
+    font-size: 24px;
+    margin-bottom: 7px;
+}
+.wrap {
+    display: flex;
+}
+.input, .button {
+    font-size: 20px;
+    border: 3px solid green;
+    outline: none;
+}
+.input {
+    padding: 4px 6px;
+}
+.button {
+    padding: 4px 15px;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
+.input:focus, .button:focus {
+    box-shadow: 0 0 10px black;
+}
+.pic {
+    display: none;
+}
+.text {
+    font-size: 22px;
+}

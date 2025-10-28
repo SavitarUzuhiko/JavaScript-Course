@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif , "Poppins";
+}
+span , a , label {
+  display: inline-block;
+}
+img{
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+  width: 140px;
+  z-index: 2;
+  position: relative;
+  padding: 20px 0;
+  bottom: 0;
+}
+body{
+  background-color:aliceblue ;
+  height: 100svh;
+  display: grid;
+  place-items: center;
+}
+.card{
+  width: 300px;
+  background-color: white;
+  text-align: center;
+  padding: 30px 20px;
+  position: relative;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px black;
+}
+.imgbox{
+  width: 100%;
+  height: 250px;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+}
+.left{
+  text-align: right;
+}
+.hp{
+  position: relative;
+  padding: 5px 15px;
+  background-color: white;
+  border-radius: 15px;
+}
+.halfCircle{
+  position: absolute;
+  width: 100%;
+  background-color: rgb(255, 166, 0);
+  height: 60%;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  border-bottom-left-radius: 200px;
+  border-bottom-right-radius: 200px;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+h1{
+  font-size: 25px;
+}
+.title{
+  background-color: orange;
+  width: min-content;
+  padding: 5px 20px;
+  color: white;
+  border-radius: 15px;
+  font-size: 18px;
+  margin: 30px 0;
+}
+.about{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  font-size: 15px;
+}
+.attackpwr{
+  font-weight: bold;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+form{
+  height: 100px;
+  display: grid;
+  place-items: center;
+}
+button{
+  padding: 15px 50px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  outline: none;
+  color: snow;
+  background-color: rgba(0, 0, 0, 0.85);
+  border-radius: 10px;
+}
+.type{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}

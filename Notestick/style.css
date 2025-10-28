@@ -1,0 +1,59 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+span , label , a {
+  display: inline-block;
+}
+.big{
+  min-height: 100svh;
+  background-color:chartreuse;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.title{
+  width: 85%;
+  display: flex;
+}
+input{
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 6px;
+  
+}
+input , li{
+  width: 250px;
+  height: 50px;
+  padding: 15px;
+  font-size: 16px;
+  font-style: italic;
+  color: black;
+  text-transform: capitalize;
+  outline: none;
+}
+ul{
+  display: grid;
+  align-items: center;
+  row-gap: 10px;
+}
+li{
+  list-style-type:none;
+  background-color: beige;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 15px;
+}
+.check{
+  width: 20px;
+  height: 20px;
+  color: green;
+  text-align: center;
+}
+.checked{
+  color: gray;
+}
+.line{
+  text-decoration: line-through;
+}

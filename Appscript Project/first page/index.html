@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First questions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <form class="big">
+
+      <div class="firstPage">
+          
+          <div class="input-group">
+            <span class="input-group-text">Familiya ismingizni kiriting : </span>
+            <div class="inputbox">
+              <input type="text" id="surname" name="surname"  placeholder="Familiya:" class="input input-width-3">
+              <input type="text" id="name" name="name" placeholder="Ism:" class="input input-width-3">
+              <input type="text" id="fathername" name="fathername" placeholder="Otangizni ismi:" class="input input-width-3">
+            </div>
+          </div>
+          <span class="fio">Masalan : Aliyev Murod Davron o'g'li</span>
+          <hr>
+          <div class="input-group">
+            <span class="input-group-text">Siz haqingizda : </span>
+            <div class="inputbox">
+              <input type="text" name="date_birth" id="date_birth"  placeholder="Tug'ilgan sana : kun.oy.yil" class=" input input-width-2">
+              <input type="text" name="region" id="region" placeholder="Tug'ilgan joyingiz : Surxondaryo viloyati Termiz tumani" class="input input-width-2">
+            </div>
+          </div>
+          <div class="input-group">
+            <span class="input-group-text"></span>
+            <div class="inputbox">
+              <input type="text" name="nationality" id="nationality"  placeholder="Millatingiz : Masalan o'zbek" class="input input-width-2">
+              <input type="text" name="information" id="information" placeholder="Ma'lumot bo'yicha mutaxasislik: " class="input input-width-2">
+            </div>
+          </div>
+          <hr>
+    
+          <div class="input-group">
+            <span class="input-group-text">Yo'nalishingiz : </span>
+            <div class="inputbox">
+              <input type="text" name="faculty" id="faculty"  placeholder="Siz o'qishga kirgan fakultet" class="input input-width-2">
+              <input type="text" name="direction" id="direction" placeholder="Siz o'qishga kirgan yo'nalish" class="input input-width-2">
+            </div>
+          </div>
+          <div class="input-group">
+            <span class="input-group-text">OTM ga kirgan sanangiz : </span>
+            <div class="inputbox">
+              <input type="text" name="year_work" id="year_work"  placeholder="O'qishga kirgan yilingiz Masalan: 2024" class="input input-width-2">
+              <input type="text" name="day_work" id="day_work" placeholder="O'qishga kirgan sanangiz Masalan: 4-sentabr" class="input input-width-2">
+            </div>
+          </div>
+          <div class="input-group">
+            <span class="input-group-text ">Biror davlat mukofoti bilan taqdirlanganmisiz</span>
+            <div class="inputbox">
+              <input type="text" name="award" id="award"  placeholder="Mukofot nomi va sanasi : Agarda mavjud bo'lsa" class="input input-width-1">
+            </div>
+          </div>
+          <div class="input-group">
+            <span class="input-group-text">Mehnat faoliyati: </span>
+            <div class="inputbox">
+              <input type="text" name="date_work" id="date_work"  placeholder="Muddati : kun/oy/yil - kun/oy/yil" class="input input-width-2">
+              <input type="text" name="name_work" id="name_work" placeholder="Ishlagan yoki o'qigan joyi" class="input input-width-2">
+            </div>
+          </div>
+    
+          <div class="input-group">
+            <span class="input-group-text ">Qaysi tillarni bilasiz</span>
+            <div class="inputbox">
+              <div class="lang">
+                <input class="checkbox" type="checkbox" name="ENG" id="eng langs">
+                <label for="eng">Ingliz tili</label>
+              </div>
+              <div class="lang">
+                <input class="checkbox" type="checkbox" name="RUS" id="rus langs">
+                <label for="rus">Rus tili</label>
+              </div>
+              <div class="lang">
+                <input class="checkbox" type="checkbox" name="DEU" id="deu langs">
+                <label for="deu">Nemis tili</label>
+              </div>
+              <div class="lang">
+                <input class="checkbox" type="checkbox" name="KOR" id="kor langs">
+                <label for="kor">Koreys tili</label>
+              </div>
+              <div class="lang">
+                <input class="checkbox" type="checkbox" name="tur" id="tur langs">
+                <label for="tur">Turk tili</label>
+              </div>
+            </div>
+          </div>
+      </div>
+      
+      <div class="secondPage none">
+        <div class="input-group">
+          <span class="input-group-text">Yaqin qarindoshingizni ma'lumotini kiriting : </span>
+          <div class="inputbox">
+            <input type="text" placeholder="Qarindoshlik darajasi: Masalan Otam" class="input input-2">
+            <input type="text"  placeholder="Familiya:" class="input input-2">
+            <input type="text" placeholder="Ism:" class="input input-2">
+            <input type="text" placeholder="Otasining ismi:" class="input input-2">
+            <input type="text" placeholder="Tug'ilgan yili:" class="input input-2">
+            <input type="text"  placeholder="Tug'ilgan joyi : Viloyat va tuman" class="input input-2">
+            <input type="text" placeholder="Ish joyi:" class="input input-2">
+            <input type="text"  placeholder="Lavozimi:" class="input input-2">
+            <input type="text"  placeholder="Doimi yashash manzili:" class="input input-width-1">
+          </div>
+        </div>
+        <div class="input-group">
+          <span class="input-group-text"></span>
+          <div class="inputbox">
+          </div>
+        </div>
+      </div>
+      
+      <div class="buttons">
+        <button class="btn next">Keyingisi</button>
+        <button class="btn none previous">Avvalgisi</button>
+        <button class="btn none add">Qo'shish</button>
+        <button id="request" class="btn none request">Jo'natish</button>
+      </div>
+
+    </form>
+
+    <table class="table none">
+      <thead>
+        <tr>
+          <th scope="col">Qarindoshligi</th>
+          <th scope="col">Familiya Ism Otasining ismi</th>
+          <th scope="col">Tug'ilgan yili va joyi</th>
+          <th scope="col">Ish joyi va lavozimi</th>
+          <th scope="col">Doimiy yashash manzili</th>
+        </tr>
+      </thead>
+      <tbody>
+      </tbody>
+    </table>
+
+    <div class="loader none">
+      <l-hourglass
+    size="150"
+    bg-opacity="0.2"
+    speed="1.85"
+    color="teal" 
+    ></l-hourglass>
+    </div>
+    <script src="script.js"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ldrs/dist/auto/hourglass.js"></script>
+</body>
+</html>
